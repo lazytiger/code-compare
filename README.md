@@ -1,0 +1,1 @@
+本项目包含了opencode和claude code两个项目的源代码，用于供deepwiki生成两个项目的代码结构并进行比较。
